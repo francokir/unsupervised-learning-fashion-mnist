@@ -1,4 +1,4 @@
-```markdown
+
 # Unsupervised Learning on Fashion-MNIST
 
 Dimensionality reduction and clustering on Fashion-MNIST using PCA, autoencoders, k-Means and Gaussian Mixture Models.
@@ -49,7 +49,6 @@ The project compares linear and nonlinear dimensionality reduction methods and s
 
 ## Project Structure
 
-```text
 .
 ├── README.md
 ├── requirements.txt
