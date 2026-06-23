@@ -1,10 +1,3 @@
-
----
-
-# README TP4 — `unsupervised-learning-fashion-mnist`
-
-Archivo: `README.md`
-
 ```markdown
 # Unsupervised Learning on Fashion-MNIST
 
